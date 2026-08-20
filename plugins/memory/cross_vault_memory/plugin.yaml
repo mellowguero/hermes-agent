@@ -1,0 +1,3 @@
+name: cross_vault_memory
+version: 0.1.0
+description: "Read-only bounded context retrieval across Daniel's local Obsidian vaults."
